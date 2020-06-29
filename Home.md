@@ -1,1 +1,2 @@
-Welcome to the boulder wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the boulder wiki!
+Thanks MOHAMMED ISRAIL__ for security advise
